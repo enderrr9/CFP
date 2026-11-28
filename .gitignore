@@ -1,0 +1,4 @@
+dev/
+*.rbxl.lock
+.DS_Store
+Thumbs.db
